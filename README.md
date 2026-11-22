@@ -15,8 +15,8 @@ Source and instant pricing: <https://tabzoola.com/pricing> · Monthly price edit
 | `custom-index-tab-prices.csv` | Paper tab sets of 3 to 25 tabs, at 25 to 1,000 sets, plain and binder-ready |
 | `binder-capacity.csv` | How many sheets fit in every 3-ring binder size, 1/2" to 5", round ring and D-ring, on 20, 24 and 28 lb paper, with the recommended fill (15% room to turn pages) and how many tab dividers fit |
 | `binder-tab-sets-by-use.csv` | Ready-made section lists by binder type (estate planning, trust administration, trial notebook, legal exhibits 1-25, wealth management client review, law office case files, real estate closings, CPA workpapers, tax return binders, employee handbooks and more), priced at 25 and 250 sets, with the order page for each |
-| `named-tab-sets.csv` | 138 named tab sets buyers ask for by use (new client welcome binder, trust funding, IEP, HOA, SDS, franchise operations manual and more): every title in order, the tab cut, the per-set price at 25 sets and the page that opens the set ready to order |
-| `court-tab-rules.csv` | Court rules on exhibit and appendix tabs: 170 rules from 160 courts, tribunals and agencies (state and federal trial and appellate courts, bankruptcy courts, immigration court and the Board of Immigration Appeals, tax courts, workers' compensation courts and utility commissions), including the courts that ban protruding tabs. Kept current by a nightly check. One row per rule, with the verbatim quote, the official source URL and the date it was checked. Guide: <https://tabzoola.com/guides/court-exhibit-tab-rules> |
+| `named-tab-sets.csv` | 160 named tab sets buyers ask for by use (new client welcome binder, trust funding, IEP, HOA, SDS, franchise operations manual and more): every title in order, the tab cut, the per-set price at 25 sets and the page that opens the set ready to order |
+| `court-tab-rules.csv` | Court rules on exhibit and appendix tabs: 187 rules from 179 courts, tribunals and agencies (state and federal trial and appellate courts, bankruptcy courts, immigration court and the Board of Immigration Appeals, tax courts, workers' compensation courts and utility commissions), including the courts that ban protruding tabs. Kept current by a nightly check. One row per rule, with the verbatim quote, the official source URL and the date it was checked. Guide: <https://tabzoola.com/guides/court-exhibit-tab-rules> |
 | `medical-chart-sections.csv` | Chart divider section lists by care setting (physician practice, outpatient clinic, hospital inpatient unit, long-term care resident chart, behavioral health, dental, chiropractic, veterinary, clinical research regulatory binder): the sections in filing order, the tab count and the typical tab cut. Common conventions, not clinical guidance. Current copy: <https://tabzoola.com/medical-chart-sections.csv> |
 | `index-tab-questions.csv` / `.jsonl` | 890 question-and-answer pairs about custom index tabs, binder dividers and how they are made, ordered and used, in Tabzoola's own words: the FAQs from 124 product pages and 34 guides on tabzoola.com, each with its topic and source URL. Plain-language reference answers (tab cuts, Mylar, collation, punching, lead times, court and binder conventions), not legal or clinical advice. |
 | `most-ordered-tab-titles.csv` | What people actually print on index tabs: 924 tab titles ordered by three or more different companies, from 68,984 printed tabs on 5,823 jobs for 804 companies in Tabzoola's own production records, 1996–2026. Ranked by how many companies ordered each title, with jobs, first and last year, and the typical position in the set. Brand, store and building names removed; no customer is identifiable. Page: <https://tabzoola.com/most-ordered-tab-titles> |
@@ -89,6 +89,14 @@ Mirror on Hugging Face: <https://huggingface.co/datasets/tabzoola/custom-index-t
 ## How to cite
 
 Tabzoola (Anselmo Die & Index), Schaumburg, Illinois. *Tabzoola Custom Index Tab Open Data.* Zenodo. <https://doi.org/10.5281/zenodo.23253693>
+
+## Research paper on the court rules
+
+The court rules file is analyzed in a published survey by John Anselmo of Tabzoola:
+
+Anselmo, John (Tabzoola). *Exhibit Tab and Binder Requirements in U.S. Court Rules: A Survey of 187 Rules from 179 Courts and Tribunals.* Report, version 1.0, Zenodo, November 18, 2026. <https://doi.org/10.5281/zenodo.24359508>
+
+Of the 187 rule provisions, 127 (68%) require or specify index tabs, 45 (24%) ban them, and 15 (8%) make them optional or prefer separator sheets. The paper, the dataset snapshot it reports and the script that computes every figure are on the Zenodo record (CC BY 4.0). Tabzoola prints custom index tabs; its sister company, Anselmo Die & Index in Schaumburg, Illinois, makes them.
 
 ## License
 
