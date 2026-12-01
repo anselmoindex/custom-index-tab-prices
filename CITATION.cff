@@ -5,18 +5,8 @@ type: dataset
 authors:
   - name: "Tabzoola (Anselmo Die & Index), Schaumburg, Illinois"
     website: "https://tabzoola.com"
-date-released: 2026-11-01
+date-released: 2026-12-01
 url: "https://tabzoola.com/tab-price-index"
 repository-code: "https://github.com/anselmoindex/custom-index-tab-prices"
 license: CC-BY-4.0
 keywords: [custom index tabs, tab dividers, binder tabs, binder capacity, pricing, open data]
-references:
-  - type: report
-    title: "Exhibit Tab and Binder Requirements in U.S. Court Rules: A Survey of 187 Rules from 179 Courts and Tribunals"
-    authors:
-      - family-names: Anselmo
-        given-names: John
-        affiliation: Tabzoola
-    year: 2026
-    doi: 10.5281/zenodo.24359508
-    url: "https://doi.org/10.5281/zenodo.24359508"
